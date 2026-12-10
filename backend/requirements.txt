@@ -1,0 +1,9 @@
+# Direct dependencies, pinned to exact versions so every machine
+# (yours, a teammate's, the production server) installs the same thing.
+# Upgrade deliberately: change a version here, reinstall, run the tests.
+
+Django==6.1.4                 # web framework, ORM, auth, admin
+djangorestframework==3.18.3   # REST API layer on top of Django
+psycopg[binary]==3.3.10       # PostgreSQL driver (psycopg 3)
+Pillow==13.0.0                # image validation for uploads (ImageField)
+python-dotenv==1.2.4          # loads backend/.env into environment variables in development

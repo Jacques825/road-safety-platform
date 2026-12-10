@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Components use these semantic names (bg-primary,
+ * text-ink, bg-surface...) rather than raw colours, so the palette can be
+ * adjusted in one place. Full rationale: documentation/03-ui-ux-plan.md
+ *
+ * Contrast notes (WCAG AA needs 4.5:1 for body text):
+ *   white on primary #15803D   = 5.0:1  -> OK for buttons and text
+ *   ink on accent #F59E0B      = 8.3:1  -> accent buttons use DARK text
+ *   white on accent            = 2.1:1  -> never do this
+ */
+@theme {
+  --color-primary: #15803d;
+  --color-primary-hover: #166534;
+  --color-primary-soft: #dcfce7;
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  --color-surface: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-accent: #f59e0b;
+  --color-accent-soft: #fef3c7;
+  --color-danger: #b91c1c;
+  --color-danger-soft: #fee2e2;
+
+  /* System fonts: zero download cost on mobile data, and they render
+     Kinyarwanda and French characters correctly. */
+  --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    @apply bg-surface text-ink antialiased;
+  }
+}

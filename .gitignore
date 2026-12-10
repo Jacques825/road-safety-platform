@@ -1,0 +1,29 @@
+# ---- Secrets: never commit ----
+.env
+.env.*
+!.env.example
+
+# ---- Python / Django ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/staticfiles/
+backend/media/
+*.sqlite3
+.coverage
+htmlcov/
+
+# ---- Node / Vite ----
+node_modules/
+frontend/dist/
+*.local
+npm-debug.log*
+
+# ---- Editors and OS ----
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
